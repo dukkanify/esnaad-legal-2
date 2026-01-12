@@ -83,6 +83,15 @@ const translations = {
         srv_tm_title: "تسجيل العلامات التجارية",
         srv_tm_desc:
             "خدمات تسجيل وحماية العلامات التجارية والملكية الفكرية للمؤسسات والأفراد.",
+        srv_real_estate_title: "إدارة العقارات",
+        srv_real_estate_desc:
+            "خدمات إدارة وتأجير العقارات، صيانة الممتلكات، وإدارة العلاقات مع المستأجرين.",
+        srv_printing_title: "خدمات الطباعة وتخليص المعاملات",
+        srv_printing_desc:
+            "خدمات الطباعة والتصوير، إعداد وتطوير المستندات، وتخليص المعاملات الحكومية والرسمية.",
+        srv_transport_title: "النقل العام",
+        srv_transport_desc:
+            "خدمات النقل العام بالحافلات المؤجرة للأفراد والمؤسسات، مع ضمان السلامة والموثوقية.",
 
         // Testimonials Section
         testimonials_title: "آراء العملاء",
@@ -132,7 +141,7 @@ const translations = {
         step_3_desc:
             "يختار العميل الوقت المناسب وطريقة التواصل (هاتف/مقابلة).",
         step_4_title: "جلسات الاستشارة",
-        step_4_desc: "مدة الاستشارة: 4 لقاءات/جلسات، مدة كل جلسة ساعة واحدة.",
+        step_4_desc: "مدة الاستشارة:1  لقاء/جلسة، مدة كل جلسة ساعة واحدة.",
         consult_note:
             "نراعي ونحافظ على أسرار عملائنا ونحترم كافة الفروق الفردية.",
 
@@ -170,6 +179,10 @@ const translations = {
         // Footer
         footer_desc: "تأسست عام 2013 - ريادة في القانون والإدارة",
         footer_copy: "© 2025 مجموعة إسناد. جميع الحقوق محفوظة.",
+
+        // Read More/Less
+        read_more: "اقرأ المزيد",
+        read_less: "اقرأ أقل",
     },
     en: {
         // Meta & Title
@@ -259,6 +272,15 @@ const translations = {
         srv_tm_title: "Trademark Registration",
         srv_tm_desc:
             "Registration and protection services for trademarks and intellectual property for institutions and individuals.",
+        srv_real_estate_title: "Real Estate Management",
+        srv_real_estate_desc:
+            "Property management and leasing services, property maintenance, and tenant relationship management.",
+        srv_printing_title: "Printing Services & Transaction Clearance",
+        srv_printing_desc:
+            "Printing and photocopying services, document preparation and development, and government and official transaction clearance.",
+        srv_transport_title: "Public Transport",
+        srv_transport_desc:
+            "Public transport services with chartered buses for individuals and institutions, ensuring safety and reliability.",
 
         // Testimonials Section
         testimonials_title: "Client Reviews",
@@ -311,7 +333,7 @@ const translations = {
             "The client chooses the appropriate time and communication method (Phone/Meeting).",
         step_4_title: "Consultation Sessions",
         step_4_desc:
-            "Consultation duration: 4 meetings/sessions, each session lasts one hour.",
+            "Consultation duration: 1 meeting/session, each session lasts one hour.",
         consult_note:
             "We respect and maintain our clients' secrets and respect all individual differences.",
 
@@ -350,5 +372,9 @@ const translations = {
         // Footer
         footer_desc: "Established 2013 - Leadership in Law & Administration",
         footer_copy: "© 2025 Esnaad Group. All rights reserved.",
+
+        // Read More/Less
+        read_more: "Read More",
+        read_less: "Read Less",
     },
 };

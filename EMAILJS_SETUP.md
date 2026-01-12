@@ -1,14 +1,4 @@
-# EmailJS Setup Guide for Esnaad Legal Website
 
-## Overview
-
-This guide will help you set up EmailJS to enable the contact form to send emails directly from the frontend without a backend server.
-
-## What is EmailJS?
-
-EmailJS is a service that allows you to send emails directly from JavaScript without any server-side code. It's perfect for static websites and frontend-only applications.
-
----
 
 ## Step 1: Create an EmailJS Account
 

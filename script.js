@@ -179,4 +179,17 @@ document.addEventListener("DOMContentLoaded", function () {
             });
         });
     }
+
+    // Read More/Read Less functionality for service cards
+    const readMoreButtons = document.querySelectorAll('.service-card button[data-bs-toggle="collapse"]');
+    readMoreButtons.forEach(button => {
+        button.addEventListener('click', function () {
+            const readMoreText = this.querySelector('.read-more-text');
+            const readLessText = this.querySelector('.read-less-text');
+
+            // Toggle visibility of text spans
+            readMoreText.classList.toggle('d-none');
+            readLessText.classList.toggle('d-none');
+        });
+    });
 });
